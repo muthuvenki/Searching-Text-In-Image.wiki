@@ -51,6 +51,8 @@ After step 4, we will be successfully scanned the image for the keyword and high
 - [x] Run the PY file 
 - [x] Output Refer output.png img file
 
+![Output](https://github.com/muthuvenki/Searching-Text-In-Image/blob/master/ocr/output.png)
+
 ### Conclusion 
 
 This is just a sample what I’ve demoed. Further we can use this in different useful way of real-life business case problems like,
